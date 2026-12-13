@@ -1,0 +1,14 @@
+/dist/
+/build/
+/blender-output/
+.venv/
+__pycache__/
+*.py[cod]
+*.blend*
+*.log
+.env*
+.codex/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
